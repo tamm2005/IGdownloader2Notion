@@ -1,0 +1,17 @@
+{
+  "username": "your_instagram_username",
+  "target_dir": "downloads/saved",
+  "download_videos": true,
+  "download_thumbnails": false,
+  "download_comments": true,
+  "iphone_support": false,
+  "max_count": 0,
+  "ig_scan_limit": 0,
+  "sleep_seconds": 2,
+  "skip_if_in_notion": true,
+  "notion_database_id": "",
+  "onedrive_folder": "Notion/IG",
+  "cleanup_media": true,
+  "stop_after_first_new": true,
+  "delete_saved_folder_after_upload": false
+}

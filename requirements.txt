@@ -1,0 +1,5 @@
+instaloader==4.10.3
+python-dotenv==1.0.1
+msal==1.28.0
+PyJWT==2.9.0
+requests==2.32.3

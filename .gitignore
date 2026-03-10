@@ -1,0 +1,12 @@
+.env
+config.json
+.instaloader/
+downloads/
+__pycache__/
+*.pyc
+.saved/
+saved/
+.venv/
+.vscode/
+.notion_post_ids_cache.json
+ig_notion_id_diff.json

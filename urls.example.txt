@@ -1,0 +1,4 @@
+# Paste one Instagram post URL per line.
+# Example:
+# https://www.instagram.com/p/CxYlO8kLabc/
+# https://www.instagram.com/reel/CyZ9xYtXdef/
